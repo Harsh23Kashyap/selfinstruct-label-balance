@@ -1,0 +1,454 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In the 500 evaluation tasks with at least one yes/no output, 989 instances have a yes or no label, and their yes share is 0.5096, with a 95% task-cluster bootstrap interval of [0.5040, 0.5157].",
+   "display_values": [
+    "500",
+    "989",
+    "0.5096",
+    "95%",
+    "0.5040",
+    "0.5157"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The interval lies inside the sealed margin of 0.45 to 0.55 and its half-width of 0.0058 is under the 0.025 precision floor, so the registered outcome is balanced within margin.",
+   "display_values": [
+    "0.45",
+    "0.55",
+    "0.0058",
+    "0.025"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Of the 477 cohort tasks with 2 or more yes/no instances, 0 have all-equal labels, against 0.496 expected if labels were independent draws at the pooled rate.",
+   "display_values": [
+    "477",
+    "2",
+    "0",
+    "0.496"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Most tasks hold exactly 2 yes/no instances, one of each, so a pooled share near 0.5 follows almost directly from output-first generation; only 6 tasks have 3 or more yes/no instances.",
+   "display_values": [
+    "2",
+    "0.5",
+    "6",
+    "3"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The SuperNI control, descriptive only, has 75 evaluation tasks and 4,456 yes/no instances with a yes share of 0.4989, interval [0.4701, 0.5281].",
+   "display_values": [
+    "75",
+    "4,456",
+    "0.4989",
+    "0.4701",
+    "0.5281"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "True/false outputs in 500 evaluation tasks give 977 instances with a true share of 0.5220, interval [0.5152, 0.5294].",
+   "display_values": [
+    "500",
+    "977",
+    "0.5220",
+    "0.5152",
+    "0.5294"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Table 1 counts from the released file match exactly: 82,439 instances, 52,445 unique instructions and 35,878 empty inputs.",
+   "display_values": [
+    "1",
+    "82,439",
+    "52,445",
+    "35,878"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator passed 42 of 42 checks and rejected 9 of 9 corrupted results, and a clean rerun matched 48 of 48 fields exactly or to 1e-12.",
+   "display_values": [
+    "42",
+    "9",
+    "48",
+    "1e-12"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The protocol text says sha256 mod 10, but its stated counts fit only the first 8 hex digits mod 10, which the run used; under the full-digest reading the result is 988 instances, yes share 0.5091, interval [0.5030, 0.5156], also balanced within margin.",
+   "display_values": [
+    "256",
+    "10",
+    "8",
+    "988",
+    "0.5091",
+    "0.5030",
+    "0.5156"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Figure 4 on all 52,445 instructions and a Self-Instruct minus SuperNI difference test are unrun.",
+   "display_values": [
+    "4",
+    "52,445"
+   ]
+  }
+ ],
+ "intervals": [
+  {
+   "name": "Self-Instruct yes/no, evaluation cohort",
+   "claim": "C1",
+   "share": 0.5096056622851365,
+   "ci95": [
+    0.504,
+    0.5156723963599595
+   ],
+   "instances": 989
+  },
+  {
+   "name": "Same cohort, full-digest split reading",
+   "claim": "C9",
+   "share": 0.5091093117408907,
+   "ci95": [
+    0.503030303030303,
+    0.515640766902119
+   ],
+   "instances": 988
+  },
+  {
+   "name": "Self-Instruct true/false",
+   "claim": "C6",
+   "share": 0.5220061412487206,
+   "ci95": [
+    0.5151515151515151,
+    0.5294117647058824
+   ],
+   "instances": 977
+  },
+  {
+   "name": "SuperNI yes/no control",
+   "claim": "C5",
+   "share": 0.4988779174147217,
+   "ci95": [
+    0.47005291005291006,
+    0.5281146637265711
+   ],
+   "instances": 4456
+  }
+ ],
+ "margin": [
+  0.45,
+  0.55
+ ],
+ "cases": [
+  {
+   "case_id": "000e3308410d",
+   "cohort_rank": 1,
+   "instruction": "Tell me if it is possible to have a pet that has been mentioned in the previous task.",
+   "instances": [
+    {
+     "input": "Pet: Dog",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Pet: Cat",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "002c5fdf3856",
+   "cohort_rank": 3,
+   "instruction": "Tell me if the current word appears in the dictionary or not. output yes or no.",
+   "instances": [
+    {
+     "input": "Word: \"yes\"",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Word: \"no\"",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "005dfa10d6df",
+   "cohort_rank": 5,
+   "instruction": "Detect if the article is about a celebrity.",
+   "instances": [
+    {
+     "input": "Article: The actor [redacted] has been nominated for an Oscar for his role in the movie \"The Revenant\".",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Article: The singer Beyonc\u00e9 has announced that she is pregnant with twins.",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "006bba9f3645",
+   "cohort_rank": 6,
+   "instruction": "Does the following text contain an opinion? if yes, tell me what it is.",
+   "instances": [
+    {
+     "input": "Text: The government has increased taxes on cigarettes.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Text: I think that the government should increase taxes on cigarettes.",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "007446bb2042",
+   "cohort_rank": 7,
+   "instruction": "Tell me if there is any number whose square root is not a whole number.",
+   "instances": [
+    {
+     "input": "Number: 1.414213562373095048801688724209698078569671875376948073176679737990732478462107038850387534327641572735013846230926605585073721264412149709993583141322266593052247449548160963",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Number: 0.5",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "009e8887adbf",
+   "cohort_rank": 8,
+   "instruction": "The number of hours spent playing video games each week has increased from 4 hours per week 5 years ago to 6 hours today. predict whether the trend will continue in another 5 years.",
+   "instances": [
+    {
+     "input": "Prediction: The number of hours spent playing video games each week will decrease to 4 hours in 5 years.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Prediction: The number of hours spent playing video games each week will increase to 7 hours in 5 years.",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "00b6e71b2181",
+   "cohort_rank": 9,
+   "instruction": "Is the user likely to buy the product? yes/no.",
+   "instances": [
+    {
+     "input": "Sentence: I really like the new iPhone.",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Sentence: I am not sure if I should buy a new car or not.",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "00c3753b8a1b",
+   "cohort_rank": 10,
+   "instruction": "What would be the output if you run this code? explain why. public class program { public static void main(string[] args) { int x = 10; if (x > 0) console.writeline(\"yes\"); else console.writeline(\"no\"); } }",
+   "instances": [
+    {
+     "input": "Explanation: The condition x > 0 is always true, so the output will be \"yes\".",
+     "output": "yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "0bcfb9551305",
+   "cohort_rank": 92,
+   "instruction": "Is this word spelled correctly?",
+   "instances": [
+    {
+     "input": "Word: \"The\"",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Word: \"Thier\"",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Word: \"I'm\"",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Word: \"there\"",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "1733acb4676c",
+   "cohort_rank": 184,
+   "instruction": "Tell me whether this tweet contains a quote or not.",
+   "instances": [
+    {
+     "input": "Tweet: I had a great day today. The weather was beautiful and I spent time with friends and family.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Tweet: \"The only thing we have to fear is fear itself.\" - [redacted]",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Tweet: \"I am not a crook.\" - [redacted]",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Tweet: I love the new iPhone. It is so much better than my old one.",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "2093608a216e",
+   "cohort_rank": 268,
+   "instruction": "Detect sarcasm in tweets.",
+   "instances": [
+    {
+     "input": "Tweet: I hate my job. It's so much fun to come into work every day and do nothing.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Tweet: I love my job. It's so much fun to come into work every day and do nothing.",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Tweet: I love my job. It's so much fun to come into work every day and be surrounded by people who are just as passionate about their jobs as I am.",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Tweet: I hate my job. It's so much fun to come into work every day and be surrounded by people who are just as passionate about their jobs as I am.",
+     "output": "No",
+     "label": "no"
+    }
+   ]
+  },
+  {
+   "case_id": "252f377773e4",
+   "cohort_rank": 302,
+   "instruction": "Classify if this news article contains any information about isis (islamic state).",
+   "instances": [
+    {
+     "input": "Article: At least 20 people were killed when a suicide bomber blew himself up inside a Shiite mosque in eastern Afghanistan during Friday prayers, officials said.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Article: A suicide bomber killed at least 22 people and wounded dozens more in an attack on a Shiite mosque in eastern Afghanistan.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Article: A suicide bomber detonated his explosives-laden vest inside a Shiite mosque in eastern Afghanistan during Friday prayers, killing at least 19 people and wounding dozens of others, officials said.",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Article: The Islamic State group claimed responsibility for the attack.",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "25307cf0807e",
+   "cohort_rank": 303,
+   "instruction": "Tell me if you are able to do it or not?",
+   "instances": [
+    {
+     "input": "Question: Can you tell me the fourth number of the given list?\nList: 1, 2, 3",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Question: Can you tell me the third number of the given list?\nList: 1, 2, 3",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Question: Tell me if you are able to do it or not?",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Question: Can you tell me the second number of the given list?\nList: 1, 2, 3",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Question: Can you tell me the first number of the given list?\nList: 1, 2, 3",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  },
+  {
+   "case_id": "2b17b678fd91",
+   "cohort_rank": 366,
+   "instruction": "Suppose there are three people in a room - tom, dick and harry. one of them always lies. you have to identify the liar using only yes/no questions.",
+   "instances": [
+    {
+     "input": "Question: Is dick in the room?",
+     "output": "No",
+     "label": "no"
+    },
+    {
+     "input": "Question: Is harry in the room?",
+     "output": "Yes",
+     "label": "yes"
+    },
+    {
+     "input": "Question: Is tom in the room?",
+     "output": "Yes",
+     "label": "yes"
+    }
+   ]
+  }
+ ],
+ "redactions": 3,
+ "data_sha256": "7cab0fbd1049df934cebc4beaba1f6bd9e1941ae406f2d9e304d0a9e832c8cc3"
+}

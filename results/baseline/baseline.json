@@ -1,0 +1,37 @@
+{
+ "label": "released-output replay",
+ "inputs": {
+  "data/gpt3_generations/batch_221203/all_instances_82K.jsonl": "d9223a1ce9efb36566100a03d569252becab4592e79c12f07d7e1627d174d75a",
+  "data/seed_tasks.jsonl": "7779004fa198fdf27cf70a159363879d8a26c53329e11b436af17b3941875f48"
+ },
+ "seed_instructions": 175,
+ "table1": {
+  "instances": 82439,
+  "unique_instructions": 52445,
+  "empty_inputs": 35878,
+  "mean_instruction_words": 15.69026599294499,
+  "mean_nonempty_input_words": 12.690534997100578,
+  "mean_output_words": 18.962918036366283
+ },
+ "figure4_dev": {
+  "slice_instructions": 5198,
+  "pairs": 909650,
+  "seconds": 55.7,
+  "bins_0.1": [
+   4,
+   441,
+   2029,
+   1768,
+   655,
+   222,
+   78,
+   1,
+   0,
+   0
+  ],
+  "modal_bin_lower": 0.2,
+  "share_above_0.7": 0.0,
+  "median": 0.3,
+  "mean": 0.31620898759655947
+ }
+}

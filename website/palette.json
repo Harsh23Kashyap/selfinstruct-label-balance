@@ -1,0 +1,82 @@
+{
+ "pairs": [
+  {
+   "name": "ink on paper",
+   "fg": "#1d1d24",
+   "bg": "#faf8f2",
+   "kind": "text"
+  },
+  {
+   "name": "muted on paper",
+   "fg": "#55556a",
+   "bg": "#faf8f2",
+   "kind": "text"
+  },
+  {
+   "name": "accent on paper",
+   "fg": "#555566",
+   "bg": "#faf8f2",
+   "kind": "text"
+  },
+  {
+   "name": "ink on band",
+   "fg": "#1d1d24",
+   "bg": "#e8e5da",
+   "kind": "text"
+  },
+  {
+   "name": "muted on band",
+   "fg": "#55556a",
+   "bg": "#e8e5da",
+   "kind": "text"
+  },
+  {
+   "name": "accent stroke on paper",
+   "fg": "#555566",
+   "bg": "#faf8f2",
+   "kind": "ui"
+  },
+  {
+   "name": "focus ring on paper",
+   "fg": "#555566",
+   "bg": "#faf8f2",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on paper",
+   "fg": "#ecebe4",
+   "bg": "#17171c",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on paper",
+   "fg": "#b0afbd",
+   "bg": "#17171c",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on paper",
+   "fg": "#a9a9bd",
+   "bg": "#17171c",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on band",
+   "fg": "#ecebe4",
+   "bg": "#2a2a31",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on band",
+   "fg": "#b0afbd",
+   "bg": "#2a2a31",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent stroke",
+   "fg": "#a9a9bd",
+   "bg": "#17171c",
+   "kind": "ui"
+  }
+ ]
+}

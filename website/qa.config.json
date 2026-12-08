@@ -1,0 +1,15 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["selfinstruct-labels-prefs"],
+  "steps": [
+    {"name": "pick a four-instance task as task B", "actions": [{"select": ["#pick-b", {"index": 9}]}], "expect": [{"text": ["#compare-line", "task B has \\d+ of 4 yes"]}]},
+    {"name": "open the extension disclosure", "actions": [{"click": "details:nth-of-type(3) summary"}], "expect": [{"visible": "details:nth-of-type(3) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused|done"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 6
+}

@@ -1,0 +1,41 @@
+{
+ "label": "authored diagnostic",
+ "slice": "dev (sha256 key mod 10 == 0)",
+ "note": "development slice only; evaluation cohort not read",
+ "self_instruct": {
+  "dev_tasks": 219,
+  "dev_instances": 429,
+  "dev_yes_share": 0.5081585081585082,
+  "dev_ci95": [
+   0.5011494252873563,
+   0.5165094339622641
+  ],
+  "dev_half_width": 0.007680004337453916,
+  "eval_tasks_with_yes_no": 2008,
+  "projected_eval_half_width": 0.0025363061133173077,
+  "concordance_dev": {
+   "tasks": 209,
+   "observed": 0.0,
+   "expected": 0.4989372687368472
+  }
+ },
+ "superni": {
+  "dev_tasks": 9,
+  "dev_instances": 449,
+  "dev_yes_share": 0.4766146993318486,
+  "dev_ci95": [
+   0.33194154488517746,
+   0.6063157894736843
+  ],
+  "dev_half_width": 0.1371871222942534,
+  "eval_tasks_with_yes_no": 75,
+  "projected_eval_half_width": 0.04752301319156239,
+  "concordance_dev": {
+   "tasks": 9,
+   "observed": 0.1111111111111111,
+   "expected": 0.0045079179290377505
+  }
+ },
+ "margin": 0.05,
+ "resolves_margin_self_instruct": true
+}

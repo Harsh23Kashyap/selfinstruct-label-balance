@@ -1,0 +1,264 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/extension.json": "2e0bf9452bd0e57f3df4f0cf22a78e93740b68fd241edd808d19493a4b2980ec",
+  "all_instances_82K.jsonl": "d9223a1ce9efb36566100a03d569252becab4592e79c12f07d7e1627d174d75a",
+  "superni_training_set_50k.jsonl": "0dd003afdf038029d7befe17e6f19155b17db4c02bde058788738412d01de0d2"
+ },
+ "passed": false,
+ "tolerances": {
+  "counts": "exact",
+  "shares and concordance": 1e-12,
+  "bootstrap bounds": 0.003
+ },
+ "checks": [
+  {
+   "name": "input sha256 all_instances_82K.jsonl",
+   "ok": true,
+   "detail": "d9223a1ce9efb36566100a03d569252becab4592e79c12f07d7e1627d174d75a"
+  },
+  {
+   "name": "input sha256 superni_training_set_50k.jsonl",
+   "ok": true,
+   "detail": "0dd003afdf038029d7befe17e6f19155b17db4c02bde058788738412d01de0d2"
+  },
+  {
+   "name": "primary.tasks",
+   "ok": true,
+   "detail": "500 vs 500"
+  },
+  {
+   "name": "primary.instances",
+   "ok": false,
+   "detail": "988 vs 989"
+  },
+  {
+   "name": "primary.yes_share",
+   "ok": false,
+   "detail": "recomputed 0.5091093117408907, reported 0.5096056622851365, tol 1e-12"
+  },
+  {
+   "name": "primary.ci95.lo",
+   "ok": true,
+   "detail": "recomputed 0.503030303030303, reported 0.504, tol 0.003"
+  },
+  {
+   "name": "primary.ci95.hi",
+   "ok": true,
+   "detail": "recomputed 0.515640766902119, reported 0.5156723963599595, tol 0.003"
+  },
+  {
+   "name": "primary.half_width_identity",
+   "ok": true,
+   "detail": "recomputed 0.005836198179979768, reported 0.005836198179979768, tol 1e-12"
+  },
+  {
+   "name": "primary.concordance.tasks",
+   "ok": false,
+   "detail": "475 vs 477"
+  },
+  {
+   "name": "primary.concordance.observed",
+   "ok": true,
+   "detail": "recomputed 0.0, reported 0.0, tol 1e-12"
+  },
+  {
+   "name": "primary.concordance.expected",
+   "ok": false,
+   "detail": "recomputed 0.49503551587163896, reported 0.49559964774490667, tol 1e-12"
+  },
+  {
+   "name": "primary.within_task.tasks",
+   "ok": false,
+   "detail": "7 vs 6"
+  },
+  {
+   "name": "primary.within_task.observed",
+   "ok": false,
+   "detail": "recomputed 0.2523809523809524, reported 0.2388888888888889, tol 1e-12"
+  },
+  {
+   "name": "control_superni.tasks",
+   "ok": false,
+   "detail": "79 vs 75"
+  },
+  {
+   "name": "control_superni.instances",
+   "ok": false,
+   "detail": "4554 vs 4456"
+  },
+  {
+   "name": "control_superni.yes_share",
+   "ok": false,
+   "detail": "recomputed 0.48902064119455424, reported 0.4988779174147217, tol 1e-12"
+  },
+  {
+   "name": "control_superni.ci95.lo",
+   "ok": false,
+   "detail": "recomputed 0.4585923835165588, reported 0.47005291005291006, tol 0.003"
+  },
+  {
+   "name": "control_superni.ci95.hi",
+   "ok": false,
+   "detail": "recomputed 0.5191659867842241, reported 0.5281146637265711, tol 0.003"
+  },
+  {
+   "name": "control_superni.half_width_identity",
+   "ok": true,
+   "detail": "recomputed 0.029030876836830533, reported 0.029030876836830533, tol 1e-12"
+  },
+  {
+   "name": "control_superni.concordance.tasks",
+   "ok": false,
+   "detail": "76 vs 72"
+  },
+  {
+   "name": "control_superni.concordance.observed",
+   "ok": false,
+   "detail": "recomputed 0.05263157894736842, reported 0.041666666666666664, tol 1e-12"
+  },
+  {
+   "name": "control_superni.concordance.expected",
+   "ok": false,
+   "detail": "recomputed 0.007633087644983311, reported 0.0074872196145561965, tol 1e-12"
+  },
+  {
+   "name": "control_superni.within_task.tasks",
+   "ok": false,
+   "detail": "76 vs 72"
+  },
+  {
+   "name": "control_superni.within_task.observed",
+   "ok": false,
+   "detail": "recomputed 0.2676785996799879, reported 0.24384427999905414, tol 1e-12"
+  },
+  {
+   "name": "secondary_true_false.tasks",
+   "ok": true,
+   "detail": "500 vs 500"
+  },
+  {
+   "name": "secondary_true_false.instances",
+   "ok": false,
+   "detail": "973 vs 977"
+  },
+  {
+   "name": "secondary_true_false.yes_share",
+   "ok": false,
+   "detail": "recomputed 0.5241521068859198, reported 0.5220061412487206, tol 1e-12"
+  },
+  {
+   "name": "secondary_true_false.ci95.lo",
+   "ok": true,
+   "detail": "recomputed 0.5172413793103449, reported 0.5151515151515151, tol 0.003"
+  },
+  {
+   "name": "secondary_true_false.ci95.hi",
+   "ok": true,
+   "detail": "recomputed 0.5320247933884298, reported 0.5294117647058824, tol 0.003"
+  },
+  {
+   "name": "secondary_true_false.half_width_identity",
+   "ok": true,
+   "detail": "recomputed 0.007130124777183611, reported 0.007130124777183611, tol 1e-12"
+  },
+  {
+   "name": "secondary_true_false.concordance.tasks",
+   "ok": false,
+   "detail": "457 vs 461"
+  },
+  {
+   "name": "secondary_true_false.concordance.observed",
+   "ok": false,
+   "detail": "recomputed 0.002188183807439825, reported 0.0021691973969631237, tol 1e-12"
+  },
+  {
+   "name": "secondary_true_false.concordance.expected",
+   "ok": false,
+   "detail": "recomputed 0.49474844441271254, reported 0.4946044103831816, tol 1e-12"
+  },
+  {
+   "name": "secondary_true_false.within_task.tasks",
+   "ok": true,
+   "detail": "9 vs 9"
+  },
+  {
+   "name": "secondary_true_false.within_task.observed",
+   "ok": true,
+   "detail": "recomputed 0.25185185185185177, reported 0.2518518518518518, tol 1e-12"
+  },
+  {
+   "name": "primary_outcome_rule",
+   "ok": true,
+   "detail": "rule on reported interval gives balanced within margin"
+  },
+  {
+   "name": "primary_outcome_recomputed",
+   "ok": true,
+   "detail": "balanced within margin"
+  },
+  {
+   "name": "mechanism_identity",
+   "ok": true,
+   "detail": "gap 0.49559964774490667, threshold 0.2, passed True"
+  },
+  {
+   "name": "settings_match_protocol",
+   "ok": true,
+   "detail": "{\"cohort_tasks\": 500, \"margin\": 0.05, \"precision_floor\": 0.025, \"reps\": 10000, \"seed\": 20261205}"
+  },
+  {
+   "name": "primary_cohort_sorted_and_disjoint_from_dev",
+   "ok": true,
+   "detail": "500 task hashes"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "score change: primary yes share +0.001",
+   "rejected": true
+  },
+  {
+   "name": "score change: lower interval bound -0.01",
+   "rejected": true
+  },
+  {
+   "name": "count change: instances +1",
+   "rejected": true
+  },
+  {
+   "name": "outcome label swapped",
+   "rejected": true
+  },
+  {
+   "name": "mechanism flag flipped",
+   "rejected": true
+  },
+  {
+   "name": "reorder: first two cohort tasks swapped",
+   "rejected": true
+  },
+  {
+   "name": "label flip: one instance in the first task",
+   "rejected": true
+  },
+  {
+   "name": "membership change: last task replaced by task 501",
+   "rejected": true
+  },
+  {
+   "name": "control concordance zeroed",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.5091093117408907,
+  "primary_ci95_independent_resampler": [
+   0.503030303030303,
+   0.515640766902119
+  ],
+  "primary_tasks": 500,
+  "primary_instances": 988
+ }
+}

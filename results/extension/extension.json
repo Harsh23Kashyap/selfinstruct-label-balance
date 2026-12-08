@@ -1,0 +1,80 @@
+{
+ "label": "actual local execution",
+ "inputs": {
+  "data/gpt3_generations/batch_221203/all_instances_82K.jsonl": "d9223a1ce9efb36566100a03d569252becab4592e79c12f07d7e1627d174d75a",
+  "data/finetuning/superni_50k/superni_training_set_50k.jsonl": "0dd003afdf038029d7befe17e6f19155b17db4c02bde058788738412d01de0d2"
+ },
+ "settings": {
+  "cohort_tasks": 500,
+  "margin": 0.05,
+  "precision_floor": 0.025,
+  "reps": 10000,
+  "seed": 20261205
+ },
+ "primary": {
+  "tasks": 500,
+  "instances": 989,
+  "yes_share": 0.5096056622851365,
+  "ci95": [
+   0.504,
+   0.5156723963599595
+  ],
+  "half_width": 0.005836198179979768,
+  "concordance": {
+   "tasks": 477,
+   "observed": 0.0,
+   "expected": 0.49559964774490667
+  },
+  "within_task_imbalance": {
+   "tasks": 6,
+   "observed": 0.2388888888888889,
+   "expected_if_fair": 0.3958333333333333
+  }
+ },
+ "primary_outcome": "balanced within margin",
+ "mechanism_check": {
+  "concordance_gap": 0.49559964774490667,
+  "threshold": 0.2,
+  "passed": true
+ },
+ "control_superni": {
+  "tasks": 75,
+  "instances": 4456,
+  "yes_share": 0.4988779174147217,
+  "ci95": [
+   0.47005291005291006,
+   0.5281146637265711
+  ],
+  "half_width": 0.029030876836830533,
+  "concordance": {
+   "tasks": 72,
+   "observed": 0.041666666666666664,
+   "expected": 0.0074872196145561965
+  },
+  "within_task_imbalance": {
+   "tasks": 72,
+   "observed": 0.24384427999905414,
+   "expected_if_fair": 0.12022462160945507
+  }
+ },
+ "secondary_true_false": {
+  "tasks": 500,
+  "instances": 977,
+  "yes_share": 0.5220061412487206,
+  "ci95": [
+   0.5151515151515151,
+   0.5294117647058824
+  ],
+  "half_width": 0.007130124777183611,
+  "concordance": {
+   "tasks": 461,
+   "observed": 0.0021691973969631237,
+   "expected": 0.4946044103831816
+  },
+  "within_task_imbalance": {
+   "tasks": 9,
+   "observed": 0.2518518518518518,
+   "expected_if_fair": 0.4444444444444444
+  }
+ }
+}

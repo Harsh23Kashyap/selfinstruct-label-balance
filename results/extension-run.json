@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c '<prt.integrity.run_with_receipt([environment/.venv/bin/python, scripts/run_extension.py], results/extension/receipt.json.gz)>'",
+ "started": "2026-12-05T20:11:56+0530",
+ "finished": "2026-12-05T20:27:55+0530",
+ "exit_code": 0,
+ "runner_seconds": 6.185,
+ "note": "started and finished bracket the prt heavy call, including about 16 minutes queued behind other heavy jobs; the runner itself took 6.185 s (receipt).",
+ "outputs": [
+  "results/extension/extension.json",
+  "results/extension/progress.jsonl",
+  "results/extension/receipt.json.gz"
+ ],
+ "receipts": 1
+}
