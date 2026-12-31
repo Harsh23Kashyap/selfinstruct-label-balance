@@ -79,7 +79,8 @@ function render(data: StudyData): void {
   app.innerHTML = `
   <section class="first" aria-labelledby="q">
     <div class="lead">
-      <h1 id="q">When a model writes the label first, are its yes/no tasks balanced?</h1>
+      <h1 id="q">How often does Self-Instruct generate a yes label?</h1>
+      <p><strong>About 51% of 989 yes-or-no instances had a yes label. Most tasks contained just one example of each answer.</strong></p>
       <p class="paper-line">Self-Instruct generates instruction data from a language model. For classification tasks the paper has the model write the label first and the input second, because inputs written first leaned toward one label. Its limitations section names balanced labels as hard and gives no number.</p>
       <h2 class="finding-h">Yes/no labels in 500 Self-Instruct evaluation tasks</h2>
       <p class="finding">${claimText(data, "C1")}</p>

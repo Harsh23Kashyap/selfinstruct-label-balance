@@ -1,5 +1,7 @@
 # Binary label balance in the released Self-Instruct data
 
+[Open the interactive study](https://harsh23kashyap.github.io/selfinstruct-label-balance/)
+
 This project replays statistics from the Self-Instruct paper (arXiv 2212.10560v2) on its released data and measures one limitation the paper names without a number: whether generated yes/no tasks have balanced labels.
 
 ## Question
