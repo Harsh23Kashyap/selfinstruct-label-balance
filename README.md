@@ -56,7 +56,7 @@ released-output replay (Table 1, Figure 4 slice), actual local execution (extens
 
 Our code is MIT (LICENSE). Self-Instruct data and code are Apache License 2.0 by their authors. See THIRD_PARTY_NOTICES.md and DATA_AND_LICENSES.md.
 
-This project was prepared with AI assistance, and every number comes from a local run recorded in results/. It is not affiliated with or endorsed by the Self-Instruct authors or their institutions.
+Every number comes from a local run recorded in `results/`. It is not affiliated with or endorsed by the Self-Instruct authors or their institutions.
 
 ## Running the scripts from this repository
 
