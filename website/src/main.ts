@@ -79,15 +79,15 @@ function render(data: StudyData): void {
   app.innerHTML = `
   <section class="first" aria-labelledby="q">
     <div class="lead">
-      <h1 id="q">How often does Self-Instruct generate a yes label?</h1>
-      <p><strong>About 51% of 989 yes-or-no instances had a yes label. Most tasks contained just one example of each answer.</strong></p>
-      <p class="paper-line">Self-Instruct generates instruction data from a language model. For classification tasks the paper has the model write the label first and the input second, because inputs written first leaned toward one label. Its limitations section names balanced labels as hard and gives no number.</p>
-      <h2 class="finding-h">Yes/no labels in 500 Self-Instruct evaluation tasks</h2>
-      <p class="finding">${claimText(data, "C1")}</p>
-      <p class="caveat">${claimText(data, "C4")}</p>
-      <h2 class="finding-h">Human-written SuperNI control</h2>
-      <p>${claimText(data, "C5")}</p>
-      <p><a class="action" href="#viewer">Open the case viewer</a></p>
+      <h1 id="q">How balanced were Self-Instruct’s yes and no labels?</h1>
+      <p>In the released evaluation data, <strong>50.96% of 989 binary examples</strong> were labeled yes. Most tasks had one example of each label, so the result describes the released dataset and its generation design.</p>
+      <p><a class="action" href="#viewer">Compare two saved tasks</a></p>
+      <details>
+        <summary>See the interval and the human-written comparison</summary>
+        <p class="finding">${claimText(data, "C1")}</p>
+        <p class="caveat">${claimText(data, "C4")}</p>
+        <p>${claimText(data, "C5")}</p>
+      </details>
     </div>
     <figure class="saved" aria-labelledby="saved-cap">
       <figcaption id="saved-cap">One saved task from the cohort, as generated</figcaption>
@@ -113,7 +113,7 @@ function render(data: StudyData): void {
     <p class="note">The SuperNI stroke is dashed because that control is descriptive only; no difference between the two sources was tested.</p>
   </section>
 
-  <section id="viewer" aria-labelledby="viewer-h" class="viewer">
+  <section id="viewer" aria-labelledby="viewer-h" class="viewer" tabindex="-1">
     <h2 id="viewer-h">Case viewer: real generated tasks from the evaluation cohort</h2>
     <p>Pick two tasks from the ${cases.length} saved here, read each generated input with the label the model wrote, and export the comparison. The saved tasks include all tasks in the cohort with three or more yes/no instances.</p>
     <p class="redaction">Generated text is shown as released, except that email addresses, phone numbers and full personal names were replaced with [redacted] (${data.redactions as number} replacements in these tasks).</p>
